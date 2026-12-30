@@ -1,2 +1,2 @@
-# Python-Tutorail
+# Python-Tutorial
 My python tutorial notes
